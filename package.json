@@ -1,0 +1,38 @@
+{
+  "name": "applydesk",
+  "version": "1.0.0",
+  "description": "ApplyDesk passport photo editor and 4 x 6 inch print tool",
+  "scripts": {
+    "test": "node test.mjs",
+    "dev": "npm run build && wrangler dev -c wrangler.local.jsonc --port 8787 --local",
+    "build": "vite build",
+    "preview": "wrangler dev -c wrangler.local.jsonc",
+    "deploy": "npm run build && npm run deploy:worker && npm run deploy:pages",
+    "ui": "vite",
+    "deploy:worker": "wrangler deploy -c wrangler.worker.jsonc",
+    "deploy:pages": "wrangler pages deploy dist --project-name 3nethiran --branch main --force"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "@fontsource-variable/inter": "^5.3.2",
+    "@mediapipe/tasks-vision": "^1.5.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "jspdf": "^4.2.1",
+    "lucide-react": "^1.94.0",
+    "pdfjs-dist": "^6.5.438",
+    "playwright": "^1.66.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-image-crop": "^11.1.2",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.4",
+    "wrangler": "^4.176.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}

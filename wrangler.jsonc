@@ -1,0 +1,6 @@
+{
+ "name":"3nethiran",
+ "pages_build_output_dir":"./dist",
+ "compatibility_date":"2026-01-01",
+ "services":[{"binding":"BACKGROUND","service":"3nethiran"}]
+}
